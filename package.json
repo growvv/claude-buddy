@@ -1,0 +1,61 @@
+{
+  "name": "@rogn/claude-buddy",
+  "version": "0.1.0",
+  "description": "Standalone Buddy/Companion toolkit plus upstream RunCc reference sources and docs.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "bin": {
+    "claude-buddy": "dist/src/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "docs",
+    "assets",
+    "reference"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json && chmod +x dist/src/cli.js",
+    "prepack": "npm run build",
+    "test": "npm run build && node dist/test/buddy.test.js",
+    "example:audit": "npm run build && node dist/examples/audit.js",
+    "example:profile": "npm run build && node dist/examples/profile.js",
+    "example:cases": "npm run build && node dist/examples/cases.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "claude-buddy",
+    "buddy",
+    "companion",
+    "ascii",
+    "cli",
+    "runcc",
+    "claude-code"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rogn/claude-buddy.git"
+  },
+  "homepage": "https://github.com/rogn/claude-buddy#readme",
+  "bugs": {
+    "url": "https://github.com/rogn/claude-buddy/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.22",
+    "typescript": "^5.8.3"
+  }
+}
