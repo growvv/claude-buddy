@@ -47,11 +47,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/rogn/claude-buddy.git"
+    "url": "git+https://github.com/growvv/claude-buddy.git"
   },
-  "homepage": "https://github.com/rogn/claude-buddy#readme",
+  "homepage": "https://github.com/growvv/claude-buddy#readme",
   "bugs": {
-    "url": "https://github.com/rogn/claude-buddy/issues"
+    "url": "https://github.com/growvv/claude-buddy/issues"
   },
   "license": "MIT",
   "devDependencies": {
